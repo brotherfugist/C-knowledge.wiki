@@ -56,5 +56,8 @@ class Foo<int> {
 ```
 ### Members of partial specializations are not related to the members of the primary template, they only need to be defined if used in the program
 details see [cpp reference](https://en.cppreference.com/w/cpp/language/partial_specialization) $Members of partial specializations
+找method的方法
+1. 找到哪个 **class** template blueprint 符合要求
+2. **所有**这个blueprint下定义的函数，找出来最符合的那个。
 
 
