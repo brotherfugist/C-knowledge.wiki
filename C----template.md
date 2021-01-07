@@ -54,5 +54,7 @@ class Foo<int> {
 
 
 ```
+### Members of partial specializations are not related to the members of the primary template, they only need to be defined if used in the program
+details see [cpp reference](https://en.cppreference.com/w/cpp/language/partial_specialization) $Members of partial specializations
 
 
