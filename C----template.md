@@ -38,6 +38,21 @@ int main() {
     TestTemplate<int> tp2(new int(),2);
 }
 ```
+### instantiation和specialization的区别注意一下
+```
+// instantiation
+A<int> a;
 
+// specialization
+template<class B>
+class Foo {
+};
+
+template<>
+class Foo<int> {
+};
+
+
+```
 
 
