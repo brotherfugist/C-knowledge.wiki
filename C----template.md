@@ -59,5 +59,6 @@ details see [cpp reference](https://en.cppreference.com/w/cpp/language/partial_s
 找method的方法
 1. 找到哪个 **class** template blueprint 符合要求
 2. **所有**这个blueprint下定义的函数，找出来最符合的那个。
+3. 详情参见 [stack overflow](https://stackoverflow.com/questions/65618108/c-explicit-specialization-can-not-access-primay-template-member-but-can-access)
 
 
