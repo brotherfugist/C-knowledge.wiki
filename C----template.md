@@ -62,3 +62,14 @@ details see [cpp reference](https://en.cppreference.com/w/cpp/language/partial_s
 3. 详情参见 [stack overflow](https://stackoverflow.com/questions/65618108/c-explicit-specialization-can-not-access-primay-template-member-but-can-access)
 
 
+### Partial specialization can have more template parameter than primary !!!
+```
+// primary template
+template<class>   // only one parameter
+struct is_function : std::false_type { };
+ 
+// specialization for regular functions
+template<class Ret, class... Args> // has 2 parameters
+struct is_function<Ret(Args...)> : std::true_type {};
+```
+
